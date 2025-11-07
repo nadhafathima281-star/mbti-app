@@ -1,0 +1,102 @@
+.features-section{
+    padding: 80px 10%;
+    text-align: center;
+    transition: background-color 0.4s ease,color 0.4s ease;
+}
+.features-section.light{
+    background-color: #f9f9ff;
+    color: #1a1a1a;
+}
+.features-section.dark{
+    background-color: #0a1929;
+    color: #f5f5f5;
+}
+.features-container h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.features-container .highlight{
+    color: #8a5cff;
+}
+.features-subtext{
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    opacity: 0.85;
+}
+.features-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 1.5rem;
+}
+.feature-card{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: transform 0.3s ease,box-shadow 0.3s ease, background-color 0.3s ease;
+    backdrop-filter: blur(6px);
+}
+.light .feature-card{
+    background-color: #fff;
+    box-shadow: 0 4px 12pc rgba(0, 0, 0, 0.08);
+}
+.dark .feature-card{
+    background-color: #132f4c;
+}
+.feature-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(138, 92, 255, 0.3);
+}
+.feature-card .icon{
+    font-size: 2.5rem;
+    color: #8a5cff;
+    margin-bottom: 1rem;
+}
+.feature-card h3{
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+}
+.feature-card p{
+    font-size: 1rem;
+    opacity: 0.9;
+}
+.learn-more-btn{
+    margin-top: 3rem;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #8a5cff;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.learn-more-btn:hover{
+    background-color: #7b4ee8;
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px rgba(138, 92, 255, 0.6);
+}
+.learn-more-btn .arrow-icon{
+    transition: transform 0.3s ease;
+}
+.learn-more-btn:hover .arrow-icon{
+    transform: translateX(5px);
+}
+
+@media(max-width:768px){
+    .features-section{
+        padding: 60px 6%;
+    }
+    .features-container h2{
+        font-size: 2rem;
+    }
+    .features-subtext{
+        font-size: 1rem;
+    }
+    .feature-card{
+        padding: 1.5rem;
+    }
+}

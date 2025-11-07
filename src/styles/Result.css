@@ -1,0 +1,140 @@
+.result-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  min-height: 80vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.result-page.light {
+  background-color: #f9f9f9;
+  color: #1e1e2f;
+}
+
+.result-page.dark {
+  background-color: #1e1e2f;
+  color: #f9f9f9f0;
+}
+
+.highlight {
+  color: #7c3aed;
+}
+
+.result-page-title {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.loading {
+  font-size: 1.2rem;
+  margin-top: 3rem;
+  text-align: center;
+  color: inherit;
+}
+
+.result-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+  transition: background 0.3s, color 0.3s;
+}
+
+.result-card.dark {
+  background-color: #2a2a40;
+  color: #f0f0f0;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.result-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.result-info h2 {
+  margin: 0;
+}
+
+.result-card h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.result-card ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.result-card p {
+  margin: 0.5rem 0;
+}
+
+.result-page .result-card {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* ---------------- Send Email Button ---------------- */
+.send-email-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #7c3aed;
+  color: #fff;
+}
+
+.send-email-btn:hover {
+  background-color: #5b21b6;
+  transform: translateY(-2px);
+}
+
+.send-email-btn:disabled {
+  background-color: #a78bfa;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .result-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .result-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .result-page-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .result-card {
+    padding: 1rem;
+  }
+
+  .send-email-btn {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,207 @@
+/* ---------- Parent Container ---------- */
+.about-page {
+  width: 100%;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ---------- Theme Colors ---------- */
+.light {
+  background-color: #f9f9f9;
+  color: #1a1a1a;
+}
+
+.dark {
+  background-color: #0a1929;
+  color: #f5f5f5;
+}
+
+/* ---------- Sections ---------- */
+.about-section {
+  width: 100%;
+  padding: 4rem 5%;
+  box-sizing: border-box;
+}
+
+/* ---------- Highlight ---------- */
+.highlight {
+  color: #6a0dad;
+}
+
+/* ---------- Section 1 & 2 (Intro / Origins) ---------- */
+.section-1, .section-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.section-1 h2,
+.section-2 h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Section 3: Features ---------- */
+.section-3 {
+  background-color: #f8f4ff;
+  border-radius: 12px;
+  margin-top: 4rem;
+  padding: 3rem 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.section-3 h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #6a0dad;
+  margin-bottom: 3rem;
+}
+
+.feature-detail {
+  margin-bottom: 2.5rem;
+}
+
+.feature-detail h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #6a0dad;
+}
+
+.feature-detail p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ---------- Section 4: Video ---------- */
+.section-4 .video-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  border-radius: 12px;
+  padding: 2rem 0;
+  align-items: flex-start;
+}
+
+.video-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.video-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.video-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.video-text .btn {
+  /* Glow button style */
+  background: #6a0dad;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.video-text .btn:hover {
+  box-shadow: 0 0 15px #6a0dad, 0 0 30px #6a0dad70;
+  background: #6a0dad;
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+.video-embed {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ---------- Section 5: Blogs & Contact ---------- */
+.section-5 h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  justify-content: flex-start;
+}
+
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.blog-card {
+  background: #f8f4ff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card h3 {
+  margin-bottom: 0.5rem;
+  color: #6a0dad;
+}
+
+.blog-card p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.read-more {
+  color: #6a0dad;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+  box-shadow: 0 0 10px #6a0dad50;
+}
+
+/* Contact CTA */
+.contact-cta {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.contact-link {
+  color: #6a0dad;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .section-4 .video-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .video-embed iframe {
+    width: 100%;
+    height: 250px;
+  }
+}

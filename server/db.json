@@ -1,0 +1,757 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "nada",
+      "email": "nada@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456"
+    },
+    {
+      "name": "Nada Fathima",
+      "email": "nadafathima331@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "id": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "trait": "E/I",
+      "question": "I feel energized after spending time with a group of people.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "2",
+      "trait": "E/I",
+      "question": "I prefer deep one-on-one conversations over large group discussions.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "3",
+      "trait": "E/I",
+      "question": "I enjoy being the center of attention.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "4",
+      "trait": "E/I",
+      "question": "I often need time alone to recharge.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "5",
+      "trait": "E/I",
+      "question": "I like starting conversations with new people.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "6",
+      "trait": "S/N",
+      "question": "I focus more on facts and details than abstract ideas.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "7",
+      "trait": "S/N",
+      "question": "I enjoy imagining future possibilities rather than focusing on the present.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "8",
+      "trait": "S/N",
+      "question": "I trust experience more than theoretical explanations.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "9",
+      "trait": "S/N",
+      "question": "I like exploring new ideas and concepts.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "10",
+      "trait": "S/N",
+      "question": "I prefer step-by-step instructions to improvisation.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "11",
+      "trait": "T/F",
+      "question": "I make decisions based on logic rather than emotions.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "12",
+      "trait": "T/F",
+      "question": "I try to maintain harmony even if it means compromising logic.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "13",
+      "trait": "T/F",
+      "question": "I value truth over tact.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "14",
+      "trait": "T/F",
+      "question": "I consider people’s feelings when making decisions.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "15",
+      "trait": "T/F",
+      "question": "I tend to be more analytical than empathetic.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "16",
+      "trait": "J/P",
+      "question": "I like to plan things in advance rather than being spontaneous.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "17",
+      "trait": "J/P",
+      "question": "I feel stressed when things are left undecided.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "18",
+      "trait": "J/P",
+      "question": "I prefer keeping my options open rather than sticking to a plan.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "19",
+      "trait": "J/P",
+      "question": "I enjoy organizing and scheduling tasks.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    },
+    {
+      "id": "20",
+      "trait": "J/P",
+      "question": "I work best when I can go with the flow.",
+      "options": [
+        "Strongly Disagree",
+        "Disagree",
+        "Neutral",
+        "Agree",
+        "Strongly Agree"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "1",
+      "type": "INTJ",
+      "title": "The Architect",
+      "description": "Imaginative and strategic thinkers with a plan for everything. They love logic, structure, and mastery of complex systems.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP9tz9tCMkmloAA3MSk44HtSZQXKXYezyn8w&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Intuitive (N)",
+        "nature": "Thinking (T)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Strategic and analytical",
+        "Independent and decisive",
+        "Confident and focused"
+      ],
+      "weaknesses": [
+        "Overly critical",
+        "Emotionally detached",
+        "Perfectionistic"
+      ],
+      "relationships": "Architects seek partners who respect their independence and can engage in deep intellectual conversations.",
+      "career_paths": "They thrive in strategy, engineering, architecture, research, and leadership roles.",
+      "famous_people": [
+        "Elon Musk",
+        "Isaac Newton",
+        "Michelle Obama"
+      ]
+    },
+    {
+      "id": "2",
+      "type": "INTP",
+      "title": "The Logician",
+      "description": "Innovative inventors with an unquenchable thirst for knowledge. They love exploring abstract ideas and possibilities.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLb52wzJ_GeKRUUKBC5XT7gL2Ko7tD9ZHaKg&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Intuitive (N)",
+        "nature": "Thinking (T)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Inventive and curious",
+        "Objective and analytical",
+        "Open-minded"
+      ],
+      "weaknesses": [
+        "Insensitive at times",
+        "Overthinker",
+        "Easily bored"
+      ],
+      "relationships": "Logicians value independence and need partners who appreciate their need for space and intellectual exploration.",
+      "career_paths": "They excel in research, data analysis, software development, and philosophy.",
+      "famous_people": [
+        "Albert Einstein",
+        "Bill Gates",
+        "Marie Curie"
+      ]
+    },
+    {
+      "id": "3",
+      "type": "ENTJ",
+      "title": "The Commander",
+      "description": "Bold, imaginative, and strong-willed leaders who always find a way—or make one.",
+      "image": "https://www.16personalities.com/static/images/personality-types/avatars/entj-commander.png",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Intuitive (N)",
+        "nature": "Thinking (T)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Efficient and confident",
+        "Charismatic and inspiring",
+        "Strategic thinkers"
+      ],
+      "weaknesses": [
+        "Impatient",
+        "Dominant",
+        "Insensitive under stress"
+      ],
+      "relationships": "Commanders bring structure and ambition to relationships, preferring driven and independent partners.",
+      "career_paths": "Natural leaders in business, management, politics, and entrepreneurship.",
+      "famous_people": [
+        "Steve Jobs",
+        "Margaret Thatcher",
+        "Franklin D. Roosevelt"
+      ]
+    },
+    {
+      "id": "4",
+      "type": "ENTP",
+      "title": "The Debater",
+      "description": "Smart and curious thinkers who cannot resist an intellectual challenge.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ4O88Kiv7r5MSUiCw4BHUSsQm08-fC_NHiw&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Intuitive (N)",
+        "nature": "Thinking (T)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Energetic",
+        "Innovative",
+        "Charismatic debaters"
+      ],
+      "weaknesses": [
+        "Argumentative",
+        "Easily distracted",
+        "Insensitive at times"
+      ],
+      "relationships": "Debaters enjoy partners who challenge their ideas and can match their energy.",
+      "career_paths": "They excel in marketing, law, communication, and innovation-driven roles.",
+      "famous_people": [
+        "Thomas Edison",
+        "Mark Twain",
+        "Tom Hanks"
+      ]
+    },
+    {
+      "id": "5",
+      "type": "INFJ",
+      "title": "The Advocate",
+      "description": "Quiet and mystical, yet very inspiring and tireless idealists who seek meaning and connection.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJC3znP0VrD_G4GjI8jJeny3fJuWr7VfbIAw&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Intuitive (N)",
+        "nature": "Feeling (F)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Empathetic",
+        "Creative",
+        "Principled"
+      ],
+      "weaknesses": [
+        "Perfectionistic",
+        "Sensitive to criticism",
+        "Reserved"
+      ],
+      "relationships": "Advocates form deep emotional bonds and seek meaningful, lasting connections.",
+      "career_paths": "They thrive in counseling, writing, psychology, and social causes.",
+      "famous_people": [
+        "Nelson Mandela",
+        "Mother Teresa",
+        "Martin Luther King Jr."
+      ]
+    },
+    {
+      "id": "6",
+      "type": "INFP",
+      "title": "The Mediator",
+      "description": "Poetic, kind, and altruistic people, always eager to help a good cause.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1D2KcUNw6DhmEanbej_7iDDcM-cefU6aRg&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Intuitive (N)",
+        "nature": "Feeling (F)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Empathetic",
+        "Idealistic",
+        "Open-minded"
+      ],
+      "weaknesses": [
+        "Overly self-critical",
+        "Easily stressed",
+        "Too idealistic"
+      ],
+      "relationships": "Mediators value emotional depth and are loyal, supportive partners.",
+      "career_paths": "They excel in writing, counseling, art, and social advocacy.",
+      "famous_people": [
+        "William Shakespeare",
+        "J.R.R. Tolkien",
+        "Alicia Keys"
+      ]
+    },
+    {
+      "id": "7",
+      "type": "ENFJ",
+      "title": "The Protagonist",
+      "description": "Charismatic and inspiring leaders, able to mesmerize their listeners and motivate others.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8yy5FQJOc-dzKPMyW5bBMKsYuSsBtBdxBOw&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Intuitive (N)",
+        "nature": "Feeling (F)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Inspiring",
+        "Altruistic",
+        "Empathetic leaders"
+      ],
+      "weaknesses": [
+        "Overly idealistic",
+        "Struggle with criticism",
+        "Overcommitted"
+      ],
+      "relationships": "Protagonists are passionate and devoted, encouraging their partners’ growth.",
+      "career_paths": "They shine in teaching, leadership, social work, and media.",
+      "famous_people": [
+        "Barack Obama",
+        "Oprah Winfrey",
+        "Maya Angelou"
+      ]
+    },
+    {
+      "id": "8",
+      "type": "ENFP",
+      "title": "The Campaigner",
+      "description": "Enthusiastic, creative, and sociable free spirits who always find a reason to smile.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn2-7ErT3YErxhbYr044kS4cQuhxHegm517w&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Intuitive (N)",
+        "nature": "Feeling (F)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Energetic",
+        "Imaginative",
+        "Friendly and open"
+      ],
+      "weaknesses": [
+        "Easily stressed",
+        "Overthinkers",
+        "Struggle with focus"
+      ],
+      "relationships": "Campaigners bring warmth and enthusiasm to relationships, valuing emotional connection.",
+      "career_paths": "They fit creative roles in media, psychology, and marketing.",
+      "famous_people": [
+        "Robin Williams",
+        "Robert Downey Jr.",
+        "Ellen DeGeneres"
+      ]
+    },
+    {
+      "id": "9",
+      "type": "ISTJ",
+      "title": "The Logistician",
+      "description": "Practical and fact-minded individuals whose reliability cannot be doubted.",
+      "image": "https://www.16personalities.com/static/images/personality-types/avatars/istj-logistician.png",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Observant (S)",
+        "nature": "Thinking (T)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Responsible",
+        "Hardworking",
+        "Honest and loyal"
+      ],
+      "weaknesses": [
+        "Stubborn",
+        "Insensitive",
+        "Uncomfortable with change"
+      ],
+      "relationships": "Logisticians are dependable partners who value loyalty and structure.",
+      "career_paths": "They excel in accounting, law enforcement, and management.",
+      "famous_people": [
+        "George Washington",
+        "Natalie Portman",
+        "Angela Merkel"
+      ]
+    },
+    {
+      "id": "10",
+      "type": "ISFJ",
+      "title": "The Defender",
+      "description": "Very dedicated and warm protectors, always ready to defend their loved ones.",
+      "image": "https://www.16personalities.com/static/images/personality-types/avatars/isfj-defender.png",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Observant (S)",
+        "nature": "Feeling (F)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Supportive",
+        "Reliable",
+        "Patient and caring"
+      ],
+      "weaknesses": [
+        "Shy with new people",
+        "Avoid confrontation",
+        "Take things personally"
+      ],
+      "relationships": "Defenders show love through service and deep commitment.",
+      "career_paths": "They thrive in healthcare, education, and social work.",
+      "famous_people": [
+        "Beyoncé",
+        "Kate Middleton",
+        "Mother Teresa"
+      ]
+    },
+    {
+      "id": "11",
+      "type": "ESTJ",
+      "title": "The Executive",
+      "description": "Excellent administrators, unsurpassed at managing things—or people.",
+      "image": "https://www.16personalities.com/static/images/personality-types/avatars/estj-executive.png",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Observant (S)",
+        "nature": "Thinking (T)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Organized",
+        "Confident",
+        "Dependable leaders"
+      ],
+      "weaknesses": [
+        "Inflexible",
+        "Judgmental",
+        "Domineering"
+      ],
+      "relationships": "Executives seek stability and loyalty in relationships.",
+      "career_paths": "They excel in management, finance, and public administration.",
+      "famous_people": [
+        "John D. Rockefeller",
+        "Michelle Obama",
+        "Sonia Sotomayor"
+      ]
+    },
+    {
+      "id": "12",
+      "type": "ESFJ",
+      "title": "The Consul",
+      "description": "Extraordinarily caring, social, and popular people, always eager to help.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdszIqFh9W3rBxGKMQBpkz4vHsgF1LzK0YUQ&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Observant (S)",
+        "nature": "Feeling (F)",
+        "tactics": "Judging (J)"
+      },
+      "strengths": [
+        "Warm and loyal",
+        "Empathetic",
+        "Sociable"
+      ],
+      "weaknesses": [
+        "People-pleasing",
+        "Insecure at times",
+        "Dislike conflict"
+      ],
+      "relationships": "Consuls are affectionate and supportive, valuing harmony.",
+      "career_paths": "They thrive in hospitality, education, and healthcare.",
+      "famous_people": [
+        "Jennifer Lopez",
+        "Taylor Swift",
+        "Steve Harvey"
+      ]
+    },
+    {
+      "id": "13",
+      "type": "ISTP",
+      "title": "The Virtuoso",
+      "description": "Bold and practical experimenters, masters of all kinds of tools.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWqGHPMttufJmB2GLrIu6LEf4jhsCzeQED_Q&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Observant (S)",
+        "nature": "Thinking (T)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Adaptable",
+        "Resourceful",
+        "Practical problem-solvers"
+      ],
+      "weaknesses": [
+        "Risk-taking",
+        "Easily bored",
+        "Insensitive at times"
+      ],
+      "relationships": "Virtuosos are independent and value freedom in relationships.",
+      "career_paths": "They do well in engineering, mechanics, and hands-on professions.",
+      "famous_people": [
+        "Clint Eastwood",
+        "Mila Kunis",
+        "Bruce Lee"
+      ]
+    },
+    {
+      "id": "14",
+      "type": "ISFP",
+      "title": "The Adventurer",
+      "description": "Flexible and charming artists, always ready to explore and experience something new.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0AParlNPM3c69RpdB_ocE1-rDYjmmIJabjw&s",
+      "traits": {
+        "mind": "Introverted (I)",
+        "energy": "Observant (S)",
+        "nature": "Feeling (F)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Artistic",
+        "Empathetic",
+        "Gentle and adaptable"
+      ],
+      "weaknesses": [
+        "Unpredictable",
+        "Easily stressed",
+        "Conflict-avoidant"
+      ],
+      "relationships": "Adventurers bring warmth and creativity to their relationships.",
+      "career_paths": "They excel in art, design, fashion, and social care.",
+      "famous_people": [
+        "Britney Spears",
+        "Lana Del Rey",
+        "Michael Jackson"
+      ]
+    },
+    {
+      "id": "15",
+      "type": "ESTP",
+      "title": "The Entrepreneur",
+      "description": "Smart, energetic, and perceptive people who truly enjoy living on the edge.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG_dJYXmaT9azD1_dNv3NEz8JjA2W6n3-jVg&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Observant (S)",
+        "nature": "Thinking (T)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Energetic",
+        "Direct",
+        "Bold decision-makers"
+      ],
+      "weaknesses": [
+        "Impulsive",
+        "Risk-prone",
+        "Easily bored"
+      ],
+      "relationships": "Entrepreneurs bring excitement and spontaneity to relationships.",
+      "career_paths": "They thrive in sales, sports, emergency services, and business.",
+      "famous_people": [
+        "Ernest Hemingway",
+        "Madonna",
+        "Jack Nicholson"
+      ]
+    },
+    {
+      "id": "16",
+      "type": "ESFP",
+      "title": "The Entertainer",
+      "description": "Spontaneous, energetic, and enthusiastic people—life is never boring around them.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd1hx0agNiKv9pW6YSlO5aMm6Ih-5NcchKgA&s",
+      "traits": {
+        "mind": "Extraverted (E)",
+        "energy": "Observant (S)",
+        "nature": "Feeling (F)",
+        "tactics": "Perceiving (P)"
+      },
+      "strengths": [
+        "Charming",
+        "Optimistic",
+        "Energetic"
+      ],
+      "weaknesses": [
+        "Easily distracted",
+        "Sensitive",
+        "Avoids conflict"
+      ],
+      "relationships": "Entertainers are affectionate and spontaneous, bringing joy to their partners’ lives.",
+      "career_paths": "They shine in performing arts, fashion, and event management.",
+      "famous_people": [
+        "Elvis Presley",
+        "Marilyn Monroe",
+        "Jamie Foxx"
+      ]
+    }
+  ],
+  "userResults": [
+    {
+      "id": "31b1",
+      "userId": "1",
+      "resultId": "9",
+      "answers": {
+        "16": "Strongly Disagree",
+        "17": "Neutral",
+        "18": "Agree",
+        "19": "Agree",
+        "20": "Agree"
+      },
+      "date": "2025-11-06T11:36:20.904Z"
+    }
+  ]
+}

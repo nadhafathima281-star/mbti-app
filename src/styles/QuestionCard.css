@@ -1,0 +1,118 @@
+.question-card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-radius: 14px;
+  padding: 2rem;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 15px rgba(128, 0, 255, 0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 350px; /* ensures consistent space even for short questions */
+  max-height: 75vh; /* prevents it from taking too much space */
+  overflow-y: auto; /* allows scrolling if question is too long */
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) transparent;
+}
+
+.question-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(128, 0, 255, 0.15);
+}
+
+.question-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  line-height: 1.5;
+  flex-shrink: 0;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: stretch;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.option-btn {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: 2px solid var(--primary-color);
+  border-radius: 10px;
+  padding: 0.9rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.option-btn:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  transform: scale(1.02);
+}
+
+.option-btn.selected {
+  background-color: var(--primary-color);
+  color: #fff;
+  box-shadow: 0 0 12px rgba(128, 0, 255, 0.4);
+  transform: scale(1.03);
+}
+
+/* Theme variables */
+.quiz-light {
+  --card-bg: #fff;
+  --text-color: #222;
+  --primary-color: #8a2be2;
+  --btn-bg: #f6f3ff;
+  --btn-text: #222;
+}
+
+.quiz-dark {
+  --card-bg: #1e1e2f;
+  --text-color: #f5f5f5;
+  --primary-color: #b580ff;
+  --btn-bg: #2b2b40;
+  --btn-text: #f5f5f5;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+  .question-card {
+    padding: 1.5rem;
+    margin: 1.5rem auto;
+    min-height: 320px;
+  }
+
+  .question-text {
+    font-size: 1.2rem;
+  }
+
+  .option-btn {
+    font-size: 0.95rem;
+    padding: 0.8rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .question-card {
+    padding: 1rem;
+    min-height: 300px;
+  }
+
+  .question-text {
+    font-size: 1rem;
+  }
+
+  .option-btn {
+    font-size: 0.9rem;
+    padding: 0.7rem 0.9rem;
+  }
+}

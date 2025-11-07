@@ -1,0 +1,165 @@
+:root {
+  /* Light mode */
+  --color-primary: #6C63FF;
+  --color-secondary: #FFD369;
+  --color-bg: #F8F9FC;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #2E2E2E;
+  --color-text-secondary: #6C757D;
+  --color-success: #00C896;
+  --color-error: #FF4D4D;
+  --color-neutral: #E0E0E0;
+}
+
+/* Dark mode */ 
+ body.dark {
+  --color-primary: #8C82FF;
+  --color-secondary: #FFC947;
+  --color-bg: #1A1A2E;
+  --color-surface: #252A34;
+  --color-text-primary: #F2F2F2;
+  --color-text-secondary: #B0B0B0;
+  --color-success: #00E6A8;
+  --color-error: #FF6B6B;
+  --color-neutral: #393E46;
+}
+
+/* Apply background + text globally */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: "Inter", sans-serif;
+}
+
+/* navbar */
+
+nav {
+  width: 100%;
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+/* ---------- QUIZ CARD ---------- */
+.quiz-card {
+  background-color: var(--color-card);
+  color: var(--color-text-primary);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quiz-card h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.75rem;
+  color: var(--color-text-primary);
+}
+
+/* ---------- OPTION BUTTONS ---------- */
+.quiz-option {
+  background-color: transparent;
+  border: 2px solid var(--color-divider);
+  border-radius: 12px;
+  color: var(--color-text-primary);
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  width: 100%;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.quiz-option:hover {
+  background-color: var(--color-secondary);
+  color: #000;
+  transform: scale(1.02);
+}
+
+/* When selected */
+.quiz-option.selected {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  font-weight: 500;
+}
+
+/* ---------- NAVIGATION BUTTON ---------- */
+.quiz-next-btn {
+  background-color: var(--color-success);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.quiz-next-btn:hover {
+  background-color: #00b78a;
+}
+
+/* Disabled button */
+.quiz-next-btn:disabled {
+  background-color: var(--color-divider);
+  color: var(--color-text-secondary);
+  cursor: not-allowed;
+}
+
+/* ---------- PROGRESS BAR ---------- */
+.progress-bar {
+  background-color: var(--color-divider);
+  border-radius: 10px;
+  height: 8px;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background-color: var(--color-primary);
+  height: 100%;
+  width: 0%;
+  transition: width 0.4s ease;
+}
